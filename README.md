@@ -1,3 +1,4 @@
+
 # Aplicativos para Windows
 
 Vitrine oficial dos aplicativos Windows do Rafael_Info, com capturas reais, descrições, recursos e links oficiais de instalação.
@@ -11,6 +12,17 @@ Para ver mais capturas, detalhes de uso e perguntas frequentes:
 [Visitar Rafael Software — aplicativos para Windows 10 e 11](https://rafaelpegado.neocities.org)
 
 ## Aplicativos
+
+### Removedor de Voz e Instrumentos
+
+Separe vocais e instrumentos de músicas, ajuste os volumes de cada faixa e salve a mixagem no Windows.
+
+[![Captura do Removedor de Voz e Instrumentos](https://rafaelpegado.neocities.org/assets/vocal-remove-captura.png)](https://apps.microsoft.com/detail/9N3N7CSLTLQJ?hl=pt-br&gl=BR&ocid=pdpshare)
+
+[**Baixar na Microsoft Store**](https://apps.microsoft.com/detail/9N3N7CSLTLQJ?hl=pt-br&gl=BR&ocid=pdpshare)
+
+- Processamento local no Windows 10 e Windows 11.
+- Controle independente de vocal e instrumentos.
 
 ### Social Video Downloader
 
