@@ -1,0 +1,25 @@
+RAFAEL SOFTWARE — SITE COM SEO E 4 APLICATIVOS
+
+Conteúdo do pacote:
+- index.html: página principal atualizada com os quatro aplicativos, SEO técnico e layout responsivo.
+- Layout responsivo para desktop, tablets, iPad e iPhone em orientações retrato e paisagem, com menu hamburger no celular.
+- assets/: capturas dos quatro aplicativos.
+- sitemap.xml: sitemap para enviar ao Google Search Console.
+- robots.txt: permite rastreamento e informa o sitemap.
+
+COMO PUBLICAR NO NEOCITIES
+1. Extraia este ZIP no computador.
+2. No painel do Neocities, envie/substitua o index.html na raiz do site.
+3. Envie/substitua robots.txt e sitemap.xml na raiz do site.
+4. Envie a pasta assets com os quatro arquivos de imagem. Se o Neocities não substituir arquivos existentes, confirme que cada arquivo novo ficou com o nome indicado.
+5. NÃO apague o arquivo google*.html que foi usado para verificar o site no Google Search Console. Ele deve continuar na raiz.
+6. Abra https://rafaelpegado.neocities.org/ e atualize a página para conferir.
+7. No Search Console, o sitemap já cadastrado é o mesmo endereço /sitemap.xml; não precisa enviá-lo repetidamente após cada alteração.
+
+APLICATIVOS
+- Removedor de Voz e Instrumentos
+- Social Video Downloader
+- Gerador de Legendas Automáticas
+- Conversor MP4 Fácil (Windows 10 e Windows 11)
+
+Observação: o sitemap lista a página inicial, pois o site é uma página única com seções para os três aplicativos.
